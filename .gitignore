@@ -1,0 +1,23 @@
+# ROS 2 / Colcon generated files
+build/
+install/
+log/
+
+# ROS and Gazebo logs
+.ros/
+.gazebo/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# ROS bag files
+*.bag
+*.db3
+*.mcap
+
+# Editor and OS temporary files
+*.swp
+*~
+.DS_Store
+Thumbs.db
